@@ -275,7 +275,7 @@ a {
 }
 .notice-list p {
   display: grid;
-  grid-template-columns: 100px 1fr;
+  grid-template-columns: 175px 1fr;
   gap: 20px;
   margin: 0;
   padding: 20px 0;
@@ -735,3 +735,5 @@ footer img { width: 150px; }
 @media (max-width: 900px) {
   footer { justify-content: center; text-align: center; }
 }
+
+.notice-note { margin: 18px 0 0; color: var(--muted); text-align: center; line-height: 1.7; }
