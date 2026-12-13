@@ -761,3 +761,13 @@ footer img { width: 150px; }
   display: block;
 }
 .about-gallery figcaption { margin-top: 10px; color: var(--muted); }
+
+.about-gallery figure { flex-basis: min(72vw, 340px); }
+.about-gallery img, .about-gallery video { aspect-ratio: 9 / 16; }
+.about-video { position: relative; }
+.about-play {
+  position: absolute; left: 50%; top: 44%; transform: translate(-50%,-50%);
+  width: 72px; height: 72px; border-radius: 50%; border: 0;
+  background: rgba(23,21,16,.72); color: #fff; font-size: 26px; cursor: pointer;
+}
+.about-video.loading .about-play { font-size: 15px; }

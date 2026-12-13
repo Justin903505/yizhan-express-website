@@ -56,3 +56,25 @@ nav?.querySelectorAll("a")
   .forEach((a) =>
     a.addEventListener("click", () => nav.classList.remove("open")),
   );
+
+// About gallery: chunked video loader (videos stored as parts for deployment)
+document.querySelectorAll(".about-video").forEach((fig) => {
+  const btn = fig.querySelector(".about-play");
+  const video = fig.querySelector("video");
+  btn?.addEventListener("click", async () => {
+    if (video.src) { video.play(); return; }
+    const base = fig.dataset.video;
+    const parts = Number(fig.dataset.parts);
+    fig.classList.add("loading");
+    const chunks = [];
+    for (let i = 0; i < parts; i++) {
+      btn.textContent = Math.round((i / parts) * 100) + "%";
+      const r = await fetch(`${base}/part-${String(i).padStart(3, "0")}.bin`);
+      chunks.push(await r.arrayBuffer());
+    }
+    video.src = URL.createObjectURL(new Blob(chunks, { type: "video/mp4" }));
+    video.controls = true;
+    btn.remove();
+    video.play();
+  });
+});
