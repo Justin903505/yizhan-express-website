@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>服务须知｜易站</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="notice.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="assets/logo-horizontal.png" alt="易站 一站式行李服务" /></a>
+      <button class="wechat-button open-wechat">联系客服</button>
+    </header>
+    <main class="notice-main">
+      <p class="eyebrow">SERVICE NOTICES</p>
+      <h1>服务须知</h1>
+      <p class="notice-intro">请选择您使用的服务，查看对应的服务须知：</p>
+      <nav class="notice-list">
+        <a href="notice-china.html"><span>易站行李邮寄回国服务须知</span><span aria-hidden="true">→</span></a>
+        <a href="notice-packing-china.html"><span>易站上门打包加邮寄回国服务须知</span><span aria-hidden="true">→</span></a>
+        <a href="notice-canada.html"><span>易站境内行李邮寄服务须知</span><span aria-hidden="true">→</span></a>
+        <a href="notice-usa.html"><span>易站邮寄行李到美国服务须知</span><span aria-hidden="true">→</span></a>
+      </nav>
+    </main>
+    <div class="modal" id="wechat-modal" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="wechat-title">
+        <button class="modal-close" aria-label="关闭">×</button>
+        <p class="eyebrow">WECHAT</p>
+        <h2 id="wechat-title">联系客服</h2>
+        <div class="wechat-qr-crop"><img src="assets/wechat-qr-source.jpg" alt="易站客服微信二维码" /></div>
+        <p>微信号</p>
+        <strong>yizhanexpress</strong>
+        <button class="primary copy-wechat">一键复制微信号</button>
+      </div>
+    </div>
+    <div class="toast">微信号已复制</div>
+    <script src="china-shipping.js"></script>
+  </body>
+</html>
