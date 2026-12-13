@@ -695,3 +695,23 @@ footer button {
   pointer-events: none;
   z-index: 1;
 }
+
+.footer-qrs {
+  grid-column: 1/-1;
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: 10px;
+}
+.footer-qrs figure { margin: 0; text-align: center; }
+.footer-qrs img {
+  width: 132px;
+  height: 132px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #fff;
+  padding: 6px;
+  filter: none;
+}
+.footer-qrs figcaption { margin-top: 8px; color: #c6bfb6; font-size: 0.85rem; }
