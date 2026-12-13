@@ -83,7 +83,7 @@ a {
   display: flex;
   align-items: center;
   padding: 75px 7vw 85px;
-  background: #f6d8b9;
+  background: linear-gradient(180deg, #c5aa8d 0%, #ccb194 20%, #cfb499 40%, #d4baa1 55%, #cbb39b 70%, #b59f88 85%, #d7bfa7 100%);
   overflow: hidden;
   position: relative;
 }
@@ -94,8 +94,6 @@ a {
   height: 100%;
   object-fit: contain;
   object-position: right center;
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 45%);
-  mask-image: linear-gradient(to right, transparent 0, #000 45%);
 }
 .hero-copy {
   width: 50%;
