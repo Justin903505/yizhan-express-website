@@ -709,9 +709,11 @@ footer button {
   width: 132px;
   height: 132px;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
-  padding: 6px;
+  padding: 2px;
   filter: none;
 }
 .footer-qrs figcaption { margin-top: 8px; color: #c6bfb6; font-size: 0.85rem; }
+
+footer button { justify-self: end; }
