@@ -342,24 +342,32 @@
   scrollbar-color: #ad8356 #ded6ca;
 }
 .luggage-gallery figure {
-  flex: 0 0 min(68vw, 760px);
+  flex: 0 0 min(68vw, 640px);
   margin: 0;
   scroll-snap-align: start;
   background: #fff;
   border-radius: 20px;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 .luggage-gallery img {
   display: block;
   width: 100%;
-  height: 440px;
+  height: auto;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
+.luggage-gallery .review-card {
+  flex-basis: min(42vw, 320px);
+}
 .luggage-gallery .review-card img {
+  aspect-ratio: auto;
   object-fit: contain;
   background: #fff;
 }
 .luggage-gallery figcaption {
+  margin-top: auto;
   padding: 18px 22px;
   color: var(--muted);
 }
@@ -535,8 +543,8 @@ footer a {
   .luggage-gallery figure {
     flex-basis: 86vw;
   }
-  .luggage-gallery img {
-    height: 310px;
+  .luggage-gallery .review-card {
+    flex-basis: 64vw;
   }
   .story-photo,
   .packing-section > img {
