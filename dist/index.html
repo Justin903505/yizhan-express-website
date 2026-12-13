@@ -9,6 +9,7 @@
     />
     <title>易站｜一站式行李服务</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="calculator.css" />
   </head>
   <body>
     <header class="site-header">
@@ -151,50 +152,178 @@
       </section>
 
       <section class="section calculator-section" id="calculator">
-        <div class="section-heading">
-          <p class="eyebrow">SHIPPING CALCULATOR</p>
-          <h2>行李运费计算器</h2>
-          <p>输入每件行李的重量与尺寸，即时查看预估计费重与运费。</p>
-        </div>
-        <div class="calculator">
-          <div class="calc-controls">
-            <label
-              >邮寄线路<select id="route">
-                <option value="china">加拿大 → 中国</option>
-                <option value="usa">加拿大 → 美国</option>
-              </select></label
-            >
-            <label
-              >重量单位<select id="weight-unit">
-                <option value="lb">lb 磅</option>
-                <option value="kg">kg 公斤</option>
-              </select></label
-            >
-            <label
-              >尺寸单位<select id="size-unit">
-                <option value="in">in 英寸</option>
-                <option value="cm">cm 厘米</option>
-              </select></label
-            >
+        <div class="mp-calculator">
+          <div class="mp-brand">
+            <img class="mp-logo" src="assets/calculator-logo.png" alt="易站一站式行李服务" />
+            <div class="mp-brand-title">行李运费计算器</div>
+            <div class="mp-brand-subtitle">选择邮寄服务，快速估算运费</div>
           </div>
-          <div id="packages" class="packages"></div>
-          <button id="add-package" class="add-package">＋ 添加一件行李</button>
-          <div class="calc-result">
-            <div>
-              <span>总计费重</span><strong id="total-weight">0 lb</strong>
+
+          <form id="mp-form">
+            <div class="mp-service-card">
+              <div class="mp-section-title mp-service-heading">请选择邮寄服务</div>
+              <div class="mp-service-tabs">
+                <div class="mp-service-tab mp-clickable" data-service="china">回国行李</div>
+                <div class="mp-service-tab mp-clickable" data-service="canada">加拿大境内邮寄</div>
+                <div class="mp-service-tab mp-clickable" data-service="usa">邮寄到美国</div>
+              </div>
+              <div class="mp-service-description" id="mp-desc-china">体积重按长×宽×高÷166计算，最低15磅起计</div>
+              <div class="mp-service-description mp-hidden" id="mp-desc-canada">体积重按长×宽×高÷160计算，最低22磅起计</div>
+              <div class="mp-service-description mp-hidden" id="mp-desc-usa">根据美国目的地州自动匹配运费档位</div>
             </div>
-            <div>
-              <span>预估运费</span><strong id="total-price">CAD $0.00</strong>
+
+            <div class="mp-card">
+              <div class="mp-section">
+                <div class="mp-section-header">
+                  <div class="mp-section-title">行李重量</div>
+                  <div class="mp-switch-group">
+                    <div class="mp-switch-item mp-clickable" data-weight-unit="lb">磅</div>
+                    <div class="mp-switch-item mp-clickable" data-weight-unit="kg">公斤</div>
+                  </div>
+                </div>
+                <div class="mp-input-box">
+                  <input class="mp-main-input" id="mp-input-weight" type="text" inputmode="decimal" placeholder="请输入行李重量" />
+                  <span class="mp-input-unit" id="mp-weight-unit-label">LB</span>
+                </div>
+                <div class="mp-hint" id="mp-weight-hint-china">单件实际重量不可超过80磅（约36.29公斤）</div>
+                <div class="mp-hint mp-hidden" id="mp-weight-hint-other">单件实际重量不可超过100磅（约45.36公斤）</div>
+              </div>
+
+              <div class="mp-divider"></div>
+
+              <div class="mp-section">
+                <div class="mp-section-header">
+                  <div class="mp-section-title">行李尺寸</div>
+                  <div class="mp-switch-group">
+                    <div class="mp-switch-item mp-clickable" data-size-unit="inch">英寸</div>
+                    <div class="mp-switch-item mp-clickable" data-size-unit="cm">厘米</div>
+                  </div>
+                </div>
+                <div class="mp-size-row">
+                  <div class="mp-size-box">
+                    <span class="mp-size-label">长</span>
+                    <input class="mp-size-input" id="mp-input-length" type="text" inputmode="decimal" placeholder="0.0" />
+                  </div>
+                  <span class="mp-multiply">×</span>
+                  <div class="mp-size-box">
+                    <span class="mp-size-label">宽</span>
+                    <input class="mp-size-input" id="mp-input-width" type="text" inputmode="decimal" placeholder="0.0" />
+                  </div>
+                  <span class="mp-multiply">×</span>
+                  <div class="mp-size-box">
+                    <span class="mp-size-label">高</span>
+                    <input class="mp-size-input" id="mp-input-height" type="text" inputmode="decimal" placeholder="0.0" />
+                  </div>
+                </div>
+                <div class="mp-hint">请测量打包完成后的外包装尺寸</div>
+              </div>
+
+              <div id="mp-block-china">
+                <div class="mp-divider"></div>
+                <div class="mp-section">
+                  <div class="mp-section-header">
+                    <div class="mp-section-title">行李单价</div>
+                    <div class="mp-rate-label">CAD / 磅</div>
+                  </div>
+                  <div class="mp-input-box">
+                    <span class="mp-dollar">$</span>
+                    <input class="mp-main-input" id="mp-input-rate" type="text" inputmode="decimal" placeholder="请输入行李单价" />
+                  </div>
+                  <div class="mp-hint">请填写客服提供的每磅运费单价</div>
+                </div>
+              </div>
+
+              <div id="mp-block-canada" class="mp-hidden">
+                <div class="mp-divider"></div>
+                <div class="mp-section">
+                  <div class="mp-section-title mp-option-heading">邮寄范围与单价</div>
+                  <div class="mp-choice-row">
+                    <div class="mp-choice-card mp-clickable" data-zone="ontario">
+                      <div class="mp-choice-name">安省省内</div>
+                      <div class="mp-choice-price">$1.5<span>/磅</span></div>
+                    </div>
+                    <div class="mp-choice-card mp-clickable" data-zone="interprovincial">
+                      <div class="mp-choice-name">跨省邮寄</div>
+                      <div class="mp-choice-price">$2<span>/磅</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="mp-block-usa" class="mp-hidden">
+                <div class="mp-divider"></div>
+                <div class="mp-section">
+                  <div class="mp-section-title mp-option-heading">美国目的地州</div>
+                  <div class="mp-picker-box mp-clickable" id="mp-picker-box">
+                    <span id="mp-picker-label">请选择目的地州</span>
+                    <span class="mp-picker-arrow">⌄</span>
+                  </div>
+                  <div class="mp-rate-bands">
+                    <div class="mp-rate-band" data-band-rate="3"><span>东部</span><span>$3/磅</span></div>
+                    <div class="mp-rate-band" data-band-rate="3.5"><span>中部</span><span>$3.5/磅</span></div>
+                    <div class="mp-rate-band" data-band-rate="4"><span>西部</span><span>$4/磅</span></div>
+                  </div>
+                  <div class="mp-selected-rate mp-hidden" id="mp-selected-rate"></div>
+                  <div class="mp-hint">阿拉斯加州和夏威夷州请联系客服询价</div>
+                </div>
+
+                <div class="mp-divider"></div>
+                <div class="mp-section">
+                  <div class="mp-section-title mp-option-heading">是否为无纸箱包装？</div>
+                  <div class="mp-irregular-description">行李箱、行李袋、轮胎、吉他等不规则或无纸箱包装物品，每件加收$25异形费</div>
+                  <div class="mp-yes-no-row">
+                    <div class="mp-yes-no-item mp-clickable" data-irregular="no">否</div>
+                    <div class="mp-yes-no-item mp-clickable" data-irregular="yes">是，+$25</div>
+                  </div>
+                </div>
+              </div>
             </div>
-            <p id="formula-note">
-              中国线 CAD $6.90/lb；体积重 = 长 × 宽 × 高 ÷ 166；每件最低计费 15
-              lb。
-            </p>
+
+            <div class="mp-error-box mp-hidden" id="mp-error"></div>
+
+            <button class="mp-calculate-btn" type="submit">计算运费</button>
+          </form>
+
+          <div class="mp-result-card mp-hidden" id="mp-result">
+            <div class="mp-result-service" id="mp-result-service"></div>
+            <div class="mp-result-title">预计行李运费</div>
+            <div class="mp-price-row">
+              <span class="mp-currency">$</span>
+              <span class="mp-price" id="mp-result-price"></span>
+              <span class="mp-cad">CAD</span>
+            </div>
+            <div class="mp-result-divider"></div>
+            <div class="mp-detail-row"><span>实际重量</span><span class="mp-detail-value" id="mp-detail-actual"></span></div>
+            <div class="mp-detail-row"><span>体积重量</span><span class="mp-detail-value" id="mp-detail-volume"></span></div>
+            <div class="mp-detail-row"><span>计费重量</span><span class="mp-detail-highlight" id="mp-detail-charge"></span></div>
+            <div class="mp-detail-row"><span>运费单价</span><span class="mp-detail-value" id="mp-detail-rate"></span></div>
+            <div id="mp-detail-usa" class="mp-hidden">
+              <div class="mp-detail-row"><span>目的地</span><span class="mp-detail-value" id="mp-detail-destination"></span></div>
+              <div class="mp-detail-row"><span>基础运费</span><span class="mp-detail-value" id="mp-detail-base"></span></div>
+              <div class="mp-detail-row"><span>异形费用</span><span class="mp-detail-value" id="mp-detail-irregular"></span></div>
+            </div>
+            <div class="mp-result-note" id="mp-result-note"></div>
           </div>
-          <p class="fine-print">
-            此结果仅供预估，不包含取件、打包、保险等可选服务；最终以工作人员复核后的
-            Invoice 为准。
-          </p>
+
+          <div class="mp-footer">
+            <div>实际重量与体积重量取较大值计费</div>
+            <div id="mp-footer-china">回国行李最低15磅计费，体积重除以166</div>
+            <div id="mp-footer-other" class="mp-hidden">加拿大境内及美国邮寄最低22磅计费，体积重除以160</div>
+            <div>以上为预估运费，最终以实际测量为准</div>
+            <button class="mp-booking-btn" id="mp-booking-btn" type="button">预约取件</button>
+            <div class="mp-copyright">© 易站行李</div>
+          </div>
+
+          <div class="mp-state-picker-mask mp-hidden" id="mp-state-picker">
+            <div class="mp-state-picker-panel">
+              <div class="mp-state-picker-header">
+                <div class="mp-state-picker-cancel mp-clickable" id="mp-state-cancel">取消</div>
+                <div class="mp-state-picker-title">选择目的地州</div>
+                <div class="mp-state-picker-confirm mp-clickable" id="mp-state-confirm">确定</div>
+              </div>
+              <div class="mp-state-picker-list" id="mp-state-list"></div>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -252,5 +381,6 @@
     </div>
     <div class="toast" role="status" aria-live="polite">微信号已复制</div>
     <script src="app.js"></script>
+    <script src="calculator.js"></script>
   </body>
 </html>
