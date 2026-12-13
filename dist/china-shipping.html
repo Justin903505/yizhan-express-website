@@ -2,14 +2,16 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="易站加拿大回国行李邮寄服务，包清关、包关税、门到门。"
+      content="易站加拿大回国行李邮寄：7.5 加币/磅包清关包关税，免费取件、空运门到门约 2 周，国内顺丰派送。两万名留学生的首选，还可选上门打包。"
     />
     <title>回国行李邮寄｜易站</title>
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="china-shipping.css" />
+    <link rel="stylesheet" href="storage.css" />
+    <link rel="stylesheet" href="calculator.css" />
   </head>
   <body>
     <header class="site-header">
@@ -19,7 +21,7 @@
       <nav class="detail-nav">
         <a href="#service">服务介绍</a><a href="#items">可以寄什么</a
         ><a href="#pricing">收费方式</a><a href="#process">邮寄流程</a
-        ><a href="#faq">常见问题</a>
+        ><a href="#faq">常见问题</a><a href="#calculator">运费计算器</a>
       </nav>
       <a
         class="wechat-button appointment-link"
@@ -35,9 +37,9 @@
         <div class="china-hero-copy">
           <p class="eyebrow">CANADA TO CHINA</p>
           <h1>回国行李邮寄</h1>
-          <p class="china-tagline">包清关 · 包关税 · 门到门</p>
+          <p class="china-tagline">包清关 · 包关税 · 免费取件 · 空运门到门</p>
           <p>
-            加拿大上门取件，国内顺丰派送。适合毕业回国、搬家及长期离境的个人自用行李，全程有人跟进。
+            两万名留学生的首选，还可选上门打包。从上门取件到国内送达，易站帮你一站式搞定：免申报、免清关，易站替您缴清关税，不用邮寄护照，不需要在机场领取申报单，不需要详细记录物品。
           </p>
           <div class="hero-actions">
             <a
@@ -55,9 +57,9 @@
       </section>
 
       <section class="service-summary" aria-label="回国行李服务摘要">
+        <div><strong>7.5 加币/磅</strong><span>包清关、包关税</span></div>
         <div><strong>约 2 周</strong><span>空运门到门</span></div>
-        <div><strong>包清关</strong><span>无需自行准备复杂材料</span></div>
-        <div><strong>包关税</strong><span>运费之外无隐藏税费</span></div>
+        <div><strong>免申报免清关</strong><span>无需准备复杂材料</span></div>
         <div><strong>顺丰派送</strong><span>国内送货到门</span></div>
       </section>
 
@@ -66,10 +68,11 @@
           <p class="eyebrow">WE KNOW THE PROBLEM</p>
           <h2>成箱的行李，怎么运回国？</h2>
         </div>
-        <div class="worry-grid">
-          <p>衣服、玩具、模型和电脑，舍不得丢，也不可能全部随身带走。</p>
-          <p>不想自己准备一堆清关材料，更担心寄完后又出现额外关税。</p>
-          <p>不熟悉申报流程，也没有时间在机场领取行李和办理手续。</p>
+        <div class="worry-grid storage-worries">
+          <p>毕业啦，成箱的行李不知道怎么运回国。</p>
+          <p>大牌衣服、玩具模型、电脑，都想要邮寄回去。</p>
+          <p>问了好几家，都要自己申报、准备一堆材料。</p>
+          <p>担心关税太贵，寄完又冒出额外费用。</p>
         </div>
       </section>
 
@@ -78,40 +81,54 @@
           <p class="eyebrow">THE SERVICE</p>
           <h2>从上门取件，到国内送达</h2>
           <p>
-            易站联合入境海关及国内顺丰，为留学生回国行李提供空运专线，全程约 2
-            周门到门。
+            我们与入境海关及国内顺丰，专为留学生回国行李开通空运专线，全程约
+            2 周门到门。更重要的是，除了运费，我们绝无任何其他隐藏收费。
           </p>
         </div>
         <div class="feature-strip">
-          <div><strong>免费取件</strong><span>加拿大预约上门</span></div>
-          <div>
-            <strong>免申报、免清关</strong><span>无需自己准备复杂材料</span>
-          </div>
-          <div>
-            <strong>包清关、包关税</strong><span>运费之外无隐藏收费</span>
-          </div>
+          <div><strong>免费取件</strong><span>加拿大全境可寄</span></div>
+          <div><strong>免申报、免清关</strong><span>易站替您缴清关税</span></div>
+          <div><strong>包清关、包关税</strong><span>运费之外无隐藏收费</span></div>
           <div><strong>顺丰送达</strong><span>国内派送到门</span></div>
         </div>
         <div class="service-story">
           <div class="story-photo">
             <img
-              src="assets/warehouse-story.jpg"
-              alt="易站多伦多仓库回国行李"
+              src="assets/china/warehouse-1.jpg"
+              alt="易站仓库内等待出运的回国行李"
             />
           </div>
           <div class="story-copy">
-            <p class="eyebrow">ONE TEAM, THE WHOLE WAY</p>
-            <h3>不是把行李交出去就结束</h3>
+            <p class="eyebrow">SINCE 2017</p>
+            <h3>一家顺利送达几万件行李的本地公司</h3>
             <p>
-              预约后，我们会确认取件信息；行李进入仓库后复核重量与尺寸，发送单号和
-              Invoice；完成空运及清关后，由国内顺丰继续派送。
+              易站的故事始于 2017
+              年的多伦多大学。成立以来服务人数超过三万人，寄存和邮寄了将近
+              10
+              万件行李；每年为加拿大数千位同学完成行李上门打包、邮寄和寄存，为有回国打算的同学站好了最后一班岗。
             </p>
             <ul>
-              <li>不需要提供机票，也不需要邮寄护照</li>
-              <li>不需要到机场领取申报单</li>
-              <li>普通个人物品无需逐件制作繁琐清单</li>
+              <li>安省本地注册实体公司，服务安省及加拿大全境</li>
+              <li>老板贾斯丁毕业于多伦多大学，深知同学们怕踩坑、怕隐藏收费的顾虑</li>
+              <li>免清关免关税的一站式服务 + 2 周左右稳定的空运门到门时效，收获无数好评</li>
+              <li>“我们成为了行李邮寄行业标准”</li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section class="detail-section promise-section">
+        <div class="promise-copy">
+          <p class="eyebrow">OUR PROMISE</p>
+          <h2>我们承诺</h2>
+        </div>
+        <div class="promise-list">
+          <p>全程空运门到门，国内由顺丰派送</p>
+          <p>数万包裹 0 丢失</p>
+          <p>不需要机票和护照</p>
+          <p>不需要繁琐的申报</p>
+          <p>你无需缴纳关税</p>
+          <p>除了运费，绝无任何其他隐藏收费</p>
         </div>
       </section>
 
@@ -143,14 +160,30 @@
             <span>04</span>
             <h3>电脑与电子产品</h3>
             <p>
-              需要如实申报并提供购买凭证或官网链接；受管制显卡不可随主机邮寄。
+              需要如实申报主机、主板、CPU、内存等信息，并提供购买凭证或官网链接；受显卡出口管制影响，显卡不能随电脑邮寄，装箱前需要拆下。
             </p>
           </article>
         </div>
+        <div class="prohibited-box">
+          <h3>哪些物品无法邮寄？</h3>
+          <p>
+            根据海关要求，以下物品无法走这条线路（客服会发给大家完整打包注意事项）：
+          </p>
+          <ul>
+            <li>全新物品、过高价值的物品</li>
+            <li>电池类：各类形式的电池</li>
+            <li>食品类：药品、肉类、茶叶、干货、烟酒</li>
+            <li>能储存信息的物品：硬盘、CD、DVD、黑胶唱片</li>
+            <li>动植物标本等其他中国海关明令禁止入境的物品</li>
+          </ul>
+          <p>
+            全新物品、保健品、化妆品等我们有其他独立线路，可以联系客服索要详细介绍。
+          </p>
+        </div>
         <div class="item-note">
-          <strong>不确定能不能寄？</strong
+          <strong>不确定有没有违禁品？</strong
           ><span
-            >把物品照片发给客服确认后再装箱。食品、液体、药品、粉末、电池及其他航空限制物品请勿自行放入。</span
+            >我们可以帮您检查。发货前我们会检查行李，发现禁寄物品会及时提醒，纸箱破损也会帮您更换。</span
           ><button class="open-wechat">发照片给客服</button>
         </div>
       </section>
@@ -160,19 +193,22 @@
           <p class="eyebrow">PACKING OPTIONS</p>
           <h2>自己打包，或者交给我们</h2>
           <p>
-            已经装好箱，可以直接预约取件；没有纸箱、物品较多或担心易碎，也可以选择打包服务。
+            不确定怎么打包更划算省心、不确定哪些是违禁品，或您在国内需要视频挑选物品——我们提供上门打包行李
+            +
+            邮寄回国一条龙式服务。您只需要把想邮寄的物品告诉我们，工作人员会带上所有打包材料上门，打包完直接取走发货。
           </p>
           <div class="packing-options">
             <div>
-              <strong>自己打包</strong
+              <strong>上门打包</strong
               ><span
-                >封箱前拍照留存，避免箱内空隙过大；外箱不要使用绳索或编织袋。</span
+                >确保没有违禁品，100%
+                按照海关要求打包；尽可能压缩体积节省运费，省去购买纸箱的麻烦，只需挑选出想要邮寄的物品即可。</span
               >
             </div>
             <div>
-              <strong>仓库打包</strong
+              <strong>免费二次加固</strong
               ><span
-                >带回仓库后使用纸箱及缓冲材料重新整理，完成后拍照确认。</span
+                >所有行李到达仓库后都会免费二次加固，我们会使用加厚胶带再次完整缠绕一遍行李。</span
               >
             </div>
           </div>
@@ -183,21 +219,6 @@
         />
       </section>
 
-      <section class="detail-section promise-section">
-        <div class="promise-copy">
-          <p class="eyebrow">OUR PROMISE</p>
-          <h2>你只需要把行李交给我们</h2>
-        </div>
-        <div class="promise-list">
-          <p>全程空运门到门，国内由顺丰派送</p>
-          <p>不需要提供机票，也不需要邮寄护照</p>
-          <p>不需要到机场领取申报单</p>
-          <p>普通个人物品无需逐件详细记录</p>
-          <p>无需另外缴纳清关税费</p>
-          <p>可选择运输保险，为重要行李增加保障</p>
-        </div>
-      </section>
-
       <section class="detail-section price-section" id="pricing">
         <div class="detail-heading">
           <p class="eyebrow">PRICING</p>
@@ -205,22 +226,68 @@
         </div>
         <div class="price-layout">
           <div class="price-card">
-            <span>回国行李基础运费</span
-            ><strong>CAD $6.90<small>/lb</small></strong>
-            <p>运费不收 HST</p>
+            <span>回国行李运费（包清关包关税）</span
+            ><strong>7.5<small> CAD/磅</small></strong>
+            <p>您无需自行清关和缴纳任何关税，没有任何隐藏收费</p>
           </div>
           <div class="price-rules">
             <p><strong>计费重</strong>实际重量与体积重量取较大值</p>
             <p><strong>体积重</strong>长 × 宽 × 高 ÷ 166（英寸）</p>
-            <p><strong>最低计费</strong>每件行李最低 15 lb</p>
-            <p>
-              <strong>最终价格</strong>以取件后复核尺寸、重量及 Invoice 为准
-            </p>
-            <p><strong>可选服务</strong>打包、材料及保险根据实际需要另行确认</p>
+            <p><strong>最低计费</strong>每件行李最低 15 磅</p>
+            <p><strong>取件费用</strong>30 加币/次，转发推文集 30 赞或小红书分享 100 字以上真实流程，任选一种即可免除</p>
+            <p><strong>丢失保障</strong>每件行李免费含 100 加元丢失保障；15 CAD 可升级保额至 500 CAD</p>
+            <p><strong>最终价格</strong>以取件后复核尺寸、重量及 Invoice 为准</p>
           </div>
         </div>
+
+        <div class="volume-compare">
+          <h3>为什么体积重比其他快递公司便宜？</h3>
+          <p>
+            我们采用十分宽松的体积费计算方式，使大多数行李不会被收取体积费用。大家邮寄的大多是衣服、鞋子、玩偶、玩具等蓬松物品，就算塞满纸箱也不会很重；许多快递公司通常除以
+            139 而不是 166——同样一只 18×18×24 inch
+            纸箱，其他公司算 56 磅体积重，易站仅 47 磅，相差 9
+            磅、省了 60 多刀。无隐藏收费更安心。
+          </p>
+          <div class="compare-grid">
+            <div class="compare-us">
+              <span>易站体积公式</span>
+              <strong>18×18×24 ÷ 166 = 47 磅</strong>
+              <p>无体积费</p>
+            </div>
+            <div>
+              <span>其他快递公司体积公式</span>
+              <strong>18×18×24 ÷ 139 = 56 磅</strong>
+              <p>有体积费</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="example-grid">
+          <article>
+            <h3>运费举例 1</h3>
+            <p>
+              行李 A 是 Canadian Tire 的大纸箱，体积 18×18×24 inch，体积重
+              18×18×24÷166 = 47 磅；实际重量 48
+              磅，实际重量大于体积重量，按照 48 磅计算。
+            </p>
+          </article>
+          <article>
+            <h3>运费举例 2</h3>
+            <p>
+              行李 B 是普通的 30 寸行李箱，体积 12×20×30 inch，体积重 43.5
+              磅；实际重量 42 磅，体积重量超过实际重量，按照 43.5 磅计算。
+            </p>
+          </article>
+        </div>
+        <p class="saving-tip">
+          <strong>省钱小窍门：</strong>使用 Canadian Tire、U-Haul
+          等非常普遍的大号纸箱，使每件行李尽可能达到 48 磅（约 21.7kg），是最划算的。衣服、玩偶容易占地方，担心打包压缩不到位产生体积费，也可以选上门打包
+          + 邮寄一站式服务，尽可能让每件行李无体积费用。
+        </p>
+
         <div class="price-actions">
           <button class="primary open-wechat">联系客服</button>
+          <a class="secondary" href="#calculator">用计算器算运费</a>
           <a
             class="secondary appointment-link"
             href="https://wj.qq.com/s2/29017136/yxoz/"
@@ -236,75 +303,38 @@
           <p class="eyebrow">REAL SHIPMENTS</p>
           <h2>部分回国行李与客户好评</h2>
           <p>
-            每一批行李都经过整理、复核与加固。左右滑动查看易站仓库内的真实回国行李。
+            每一批行李都经过整理、复核与加固。左右滑动查看易站仓库内的真实回国行李与客户反馈。
           </p>
         </div>
         <div class="luggage-gallery" aria-label="真实回国行李照片">
           <figure>
-            <img
-              src="assets/real-luggage/shipment-a-0.jpg"
-              alt="易站回国行李实拍一"
-            />
+            <img src="assets/china/warehouse-1.jpg" alt="易站仓库内等待出运的回国行李" loading="lazy" />
             <figcaption>仓库内完成整理的回国行李</figcaption>
           </figure>
           <figure>
-            <img
-              src="assets/real-luggage/shipment-a-1.jpg"
-              alt="易站回国行李实拍二"
-            />
-            <figcaption>完成加固，等待安排出运</figcaption>
+            <img src="assets/china/warehouse-2.jpg" alt="完成加固的回国纸箱" loading="lazy" />
+            <figcaption>完成二次加固，等待安排出运</figcaption>
           </figure>
           <figure>
-            <img
-              src="assets/real-luggage/shipment-a-3.jpg"
-              alt="车辆内准备取运的回国行李"
-            />
-            <figcaption>取件完成，准备送回仓库</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="assets/real-luggage/shipment-b-0.jpg"
-              alt="托盘上分类整理的回国行李"
-            />
+            <img src="assets/china/warehouse-3.jpg" alt="整齐码放的回国行李" loading="lazy" />
             <figcaption>不同尺寸行李分类整理</figcaption>
           </figure>
-          <figure class="review-card">
-            <img
-              src="assets/real-luggage/customer-review-01.png"
-              alt="客户对易站回国行李运输时效的真实评价"
-            />
-            <figcaption>客户反馈：运输顺利，服务满意</figcaption>
+          <figure>
+            <img src="assets/china/warehouse-4.jpg" alt="易站加拿大总仓行李" loading="lazy" />
+            <figcaption>易站加拿大总仓，统一出单发回国</figcaption>
           </figure>
           <figure class="review-card">
-            <img
-              src="assets/real-luggage/customer-review-02.png"
-              alt="客户对易站回国行李服务的真实评价"
-            />
-            <figcaption>客户反馈：国内收货一切顺利</figcaption>
+            <img src="assets/china/review-1.jpg" alt="客户反馈聊天截图" loading="lazy" />
+            <figcaption>客户反馈：很满意，谢谢你们了</figcaption>
           </figure>
           <figure class="review-card">
-            <img
-              src="assets/real-luggage/customer-review-03.png"
-              alt="客户对易站行李打包和运输速度的真实评价"
-            />
-            <figcaption>客户反馈：包装稳妥，运输速度快</figcaption>
+            <img src="assets/china/review-2.jpg" alt="客户反馈聊天截图" loading="lazy" />
+            <figcaption>客户反馈：这么快，包装得还 OK</figcaption>
           </figure>
           <figure class="review-card">
-            <img
-              src="assets/real-luggage/customer-review-04.png"
-              alt="客户收到易站寄送行李后的真实评价"
-            />
-            <figcaption>客户反馈：两件行李快速送达</figcaption>
+            <img src="assets/china/review-3.jpg" alt="客户反馈聊天截图" loading="lazy" />
+            <figcaption>客户反馈：两个行李都收到了，速度有点快</figcaption>
           </figure>
-        </div>
-        <div class="review-strip">
-          <blockquote>
-            “从预约到国内收货都有人跟进，流程比想象中简单很多。”
-          </blockquote>
-          <blockquote>“纸箱加固得很仔细，收到时行李状态很好。”</blockquote>
-          <blockquote>
-            “不用自己研究清关材料，毕业回国省了很多时间。”
-          </blockquote>
         </div>
       </section>
 
@@ -317,22 +347,28 @@
           <div>
             <span>01</span>
             <h3>一键预约</h3>
-            <p>在线填写取件地址、时间和行李信息。</p>
+            <p>在线填写取件地址、时间和行李信息，加拿大全境都可以寄。</p>
           </div>
           <div>
             <span>02</span>
-            <h3>免费取件</h3>
-            <p>工作人员按预约时间收取行李。</p>
+            <h3>上门取件</h3>
+            <p>
+              大多伦多、哈密尔顿和滑铁卢地区由易站团队亲自上门取件打包；加拿大其他地区预约
+              Purolator 免费上门取件，送到易站加拿大总仓。
+            </p>
           </div>
           <div>
             <span>03</span>
-            <h3>复核出单</h3>
-            <p>复核重量和尺寸，发送单号与 Invoice。</p>
+            <h3>加固出单</h3>
+            <p>
+              行李到仓后免费二次加固、复核重量尺寸；取走后 24
+              小时内客服完成出单，线上发给您每一件行李的单号，可扫码追踪物流状态。
+            </p>
           </div>
           <div>
             <span>04</span>
             <h3>空运到门</h3>
-            <p>完成运输及清关后，由顺丰送货上门。</p>
+            <p>易站协助办理清关和申报并承担关税，国内由顺丰派送，全程约 2 周门到门。</p>
           </div>
         </div>
       </section>
@@ -340,44 +376,269 @@
       <section class="detail-section faq-section" id="faq">
         <div class="detail-heading">
           <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
-          <h2>寄之前，大家最常问这些</h2>
+          <h2>邮寄回国 Q&amp;A</h2>
+          <p>你想知道的都在这里。</p>
         </div>
         <div class="faq-list">
           <details open>
-            <summary>需要本人已经回国，或者提供机票吗？</summary>
-            <p>不需要。预约和运输不以机票为前提，也不需要邮寄护照原件。</p>
-          </details>
-          <details>
-            <summary>需要自己申报和办理清关吗？</summary>
+            <summary>哪些地区可以邮寄？</summary>
             <p>
-              普通个人行李由易站协助处理运输及清关流程，不需要客户到机场领取申报单。
+              加拿大全境都可以！如果您在大多伦多、哈密尔顿和滑铁卢地区，将由易站团队亲自上门取件和打包您的行李；如果您在加拿大其他地区，我们将预约
+              Purolator 为您免费上门取件送到易站加拿大总仓，收到行李后二次加固并为您出单发回国。
             </p>
           </details>
           <details>
-            <summary>大概多久可以收到？</summary>
+            <summary>价格如何计算？</summary>
             <p>
-              正常情况下全程约 2
-              周门到门。航班、海关查验、节假日及目的地派送情况可能影响具体时效。
+              行李打包后的运费为 7.5 CAD/磅，包清关包关税。您无需自行清关和缴纳任何关税，没有任何隐藏收费。页面下方有运费计算器，可以算出每件行李的准确运费。
             </p>
           </details>
           <details>
-            <summary>为什么要计算体积重量？</summary>
+            <summary>体积重怎么计算？</summary>
             <p>
-              航空运输同时考虑重量和占用空间，因此实际重量与体积重量取较大值作为计费重。
+              根据国际物流要求，体积重和实际重量相比，哪个数值更大按照哪个计算。体积重公式为：长（inch）×
+              宽（inch）× 高（inch）÷ 166 = X 磅。
             </p>
           </details>
           <details>
-            <summary>电脑可以寄吗？</summary>
+            <summary>为什么体积重比其他快递公司便宜？</summary>
             <p>
-              电脑需要如实申报主机、主板、CPU、内存等信息，并提供购买凭证或官网链接。受显卡出口管制影响，显卡不能随电脑邮寄，装箱前需要拆下。
+              我们采用十分宽松的体积费计算方式，使大多数行李不会被收取体积费用。许多快递公司通常除以
+              139 而不是 166：同样一只 18×18×24 inch 纸箱，其他公司产生 56
+              磅体积重，易站仅 47 磅，相差 9 磅、省了 60
+              多刀。目的是让大家更准确算出每一件行李的运费，不希望行李被取走后才发现上了体积重的坑。
             </p>
           </details>
           <details>
-            <summary>行李损坏或遗失怎么办？</summary>
+            <summary>行李会被税吗？</summary>
             <p>
-              每件行李都会留存运输信息并提供追踪；如需更高保障，可在寄出前向客服选择合适的运输保险。
+              不会！不会！不会！此线路全程不需要本人自己清关，不需要本人自己申报，清关和申报均由我们协助办理，如产生关税也由易站承担。此外，您不需要本人提前回国，不需要在机场领取和填写分运行李申报单，不需要和海关交涉，所有繁琐的流程易站全会为大家搞定。
             </p>
           </details>
+          <details>
+            <summary>哪些物品无法邮寄？</summary>
+            <p>
+              根据海关要求：全新物品、过高价值的物品；电池类（各类形式的电池）；食品类（药品、肉类、茶叶、干货、烟酒）；能储存信息的物品（硬盘、CD、DVD、黑胶唱片）；动植物标本等其他中国海关明令禁止入境的物品，无法走这条线路。客服会发给大家完整打包注意事项。全新物品、保健品、化妆品等我们有其他独立线路，可联系客服索要详细介绍。
+            </p>
+          </details>
+          <details>
+            <summary>行李会二次加固吗？</summary>
+            <p>
+              会哦。所有行李在到达仓库后都会免费进行二次加固，我们会使用加厚胶带再次完整缠绕一遍行李。
+            </p>
+          </details>
+          <details>
+            <summary>可以上门帮我打包吗？</summary>
+            <p>
+              当然可以！我们提供上门打包行李 +
+              邮寄回国一条龙式服务，您只需要把想邮寄的物品告诉我们，工作人员会带上所有打包材料上门，打包完直接取走发货。
+            </p>
+          </details>
+          <details>
+            <summary>行李收拾好了，但不确定有没有违禁品，可以帮我检查吗？</summary>
+            <p>
+              当然可以！我们的丰富邮寄经验更熟悉海关的最新要求。发货前我们会帮您检查行李，发现禁寄物品会及时提醒，纸箱破损也会帮您更换。
+            </p>
+          </details>
+          <details>
+            <summary>行李会丢失吗？</summary>
+            <p>
+              得益于对待每一件行李的认真及国内顺丰的完善物流，公司成立以来五万余件回国行李丢失率为
+              0。行李发货后，易站将主动追踪您的每一件行李，确保万无一失到达国内的家中。同时，每件行李免费含
+              100 加元丢失保障；我们也提供保额升级服务，15 CAD 可升级保额至
+              500 CAD，如需请主动告知客服。
+            </p>
+          </details>
+          <details>
+            <summary>发货后有单号追踪吗？</summary>
+            <p>
+              有的。您的行李在被取走后的 24
+              小时内，客服会第一时间完成出单并线上发给您每一件行李的单号，您可以直接通过单号上的二维码追踪到每一箱行李的物流状态，实时掌握动态。
+            </p>
+          </details>
+        </div>
+      </section>
+
+            <section class="section calculator-section" id="calculator">
+        <div class="section-heading">
+          <p class="eyebrow">SHIPPING CALCULATOR</p>
+          <h2>行李运费计算器</h2>
+          <p>回国行李单价已按 7.5 加币/磅预填，输入每件行李的重量与尺寸，即可算出准确运费。</p>
+        </div>
+        <div class="mp-calculator">
+          <form id="mp-form" class="mp-layout">
+            <div class="mp-form-col">
+              <div class="mp-service-card">
+                <div class="mp-section-title mp-service-heading">请选择邮寄服务</div>
+                <div class="mp-service-tabs">
+                  <div class="mp-service-tab mp-clickable" data-service="china">回国行李</div>
+                  <div class="mp-service-tab mp-clickable" data-service="canada">加拿大境内邮寄</div>
+                  <div class="mp-service-tab mp-clickable" data-service="usa">邮寄到美国</div>
+                </div>
+                <div class="mp-service-description" id="mp-desc-china">体积重按长×宽×高÷166计算，最低15磅起计</div>
+                <div class="mp-service-description mp-hidden" id="mp-desc-canada">体积重按长×宽×高÷160计算，最低22磅起计</div>
+                <div class="mp-service-description mp-hidden" id="mp-desc-usa">根据美国目的地州自动匹配运费档位</div>
+              </div>
+
+              <div class="mp-card">
+                <div class="mp-section">
+                  <div class="mp-section-header">
+                    <div class="mp-section-title">行李重量</div>
+                    <div class="mp-switch-group">
+                      <div class="mp-switch-item mp-clickable" data-weight-unit="lb">磅</div>
+                      <div class="mp-switch-item mp-clickable" data-weight-unit="kg">公斤</div>
+                    </div>
+                  </div>
+                  <div class="mp-input-box">
+                    <input class="mp-main-input" id="mp-input-weight" type="text" inputmode="decimal" placeholder="请输入行李重量" />
+                    <span class="mp-input-unit" id="mp-weight-unit-label">LB</span>
+                  </div>
+                  <div class="mp-hint" id="mp-weight-hint-china">单件实际重量不可超过80磅（约36.29公斤）</div>
+                  <div class="mp-hint mp-hidden" id="mp-weight-hint-other">单件实际重量不可超过100磅（约45.36公斤）</div>
+                </div>
+
+                <div class="mp-divider"></div>
+
+                <div class="mp-section">
+                  <div class="mp-section-header">
+                    <div class="mp-section-title">行李尺寸</div>
+                    <div class="mp-switch-group">
+                      <div class="mp-switch-item mp-clickable" data-size-unit="inch">英寸</div>
+                      <div class="mp-switch-item mp-clickable" data-size-unit="cm">厘米</div>
+                    </div>
+                  </div>
+                  <div class="mp-size-row">
+                    <div class="mp-size-box">
+                      <span class="mp-size-label">长</span>
+                      <input class="mp-size-input" id="mp-input-length" type="text" inputmode="decimal" placeholder="0.0" />
+                    </div>
+                    <span class="mp-multiply">×</span>
+                    <div class="mp-size-box">
+                      <span class="mp-size-label">宽</span>
+                      <input class="mp-size-input" id="mp-input-width" type="text" inputmode="decimal" placeholder="0.0" />
+                    </div>
+                    <span class="mp-multiply">×</span>
+                    <div class="mp-size-box">
+                      <span class="mp-size-label">高</span>
+                      <input class="mp-size-input" id="mp-input-height" type="text" inputmode="decimal" placeholder="0.0" />
+                    </div>
+                  </div>
+                  <div class="mp-hint">请测量打包完成后的外包装尺寸</div>
+                </div>
+
+                <div id="mp-block-china">
+                  <div class="mp-divider"></div>
+                  <div class="mp-section">
+                    <div class="mp-section-header">
+                      <div class="mp-section-title">行李单价</div>
+                      <div class="mp-rate-label">CAD / 磅</div>
+                    </div>
+                    <div class="mp-input-box">
+                      <span class="mp-dollar">$</span>
+                      <input class="mp-main-input" id="mp-input-rate" type="text" value="7.5" inputmode="decimal" placeholder="请输入行李单价" />
+                    </div>
+                    <div class="mp-hint">请填写客服提供的每磅运费单价</div>
+                  </div>
+                </div>
+
+                <div id="mp-block-canada" class="mp-hidden">
+                  <div class="mp-divider"></div>
+                  <div class="mp-section">
+                    <div class="mp-section-title mp-option-heading">邮寄范围与单价</div>
+                    <div class="mp-choice-row">
+                      <div class="mp-choice-card mp-clickable" data-zone="ontario">
+                        <div class="mp-choice-name">安省省内</div>
+                        <div class="mp-choice-price">$1.5<span>/磅</span></div>
+                      </div>
+                      <div class="mp-choice-card mp-clickable" data-zone="interprovincial">
+                        <div class="mp-choice-name">跨省邮寄</div>
+                        <div class="mp-choice-price">$2<span>/磅</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="mp-block-usa" class="mp-hidden">
+                  <div class="mp-divider"></div>
+                  <div class="mp-section">
+                    <div class="mp-section-title mp-option-heading">美国目的地州</div>
+                    <div class="mp-picker-box mp-clickable" id="mp-picker-box">
+                      <span id="mp-picker-label">请选择目的地州</span>
+                      <span class="mp-picker-arrow">⌄</span>
+                    </div>
+                    <div class="mp-rate-bands">
+                      <div class="mp-rate-band" data-band-rate="3"><span>东部</span><span>$3/磅</span></div>
+                      <div class="mp-rate-band" data-band-rate="3.5"><span>中部</span><span>$3.5/磅</span></div>
+                      <div class="mp-rate-band" data-band-rate="4"><span>西部</span><span>$4/磅</span></div>
+                    </div>
+                    <div class="mp-selected-rate mp-hidden" id="mp-selected-rate"></div>
+                    <div class="mp-hint">阿拉斯加州和夏威夷州请联系客服询价</div>
+                  </div>
+
+                  <div class="mp-divider"></div>
+                  <div class="mp-section">
+                    <div class="mp-section-title mp-option-heading">是否为无纸箱包装？</div>
+                    <div class="mp-irregular-description">行李箱、行李袋、轮胎、吉他等不规则或无纸箱包装物品，每件加收$25异形费</div>
+                    <div class="mp-yes-no-row">
+                      <div class="mp-yes-no-item mp-clickable" data-irregular="no">否</div>
+                      <div class="mp-yes-no-item mp-clickable" data-irregular="yes">是，+$25</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mp-error-box mp-hidden" id="mp-error"></div>
+
+              <button class="mp-calculate-btn" type="submit">计算运费</button>
+            </div>
+
+            <div class="mp-side-col">
+              <div class="mp-result-card mp-hidden" id="mp-result">
+                <div class="mp-result-service" id="mp-result-service"></div>
+                <div class="mp-result-title">预计行李运费</div>
+                <div class="mp-price-row">
+                  <span class="mp-currency">$</span>
+                  <span class="mp-price" id="mp-result-price"></span>
+                  <span class="mp-cad">CAD</span>
+                </div>
+                <div class="mp-result-divider"></div>
+                <div class="mp-detail-row"><span>实际重量</span><span class="mp-detail-value" id="mp-detail-actual"></span></div>
+                <div class="mp-detail-row"><span>体积重量</span><span class="mp-detail-value" id="mp-detail-volume"></span></div>
+                <div class="mp-detail-row"><span>计费重量</span><span class="mp-detail-highlight" id="mp-detail-charge"></span></div>
+                <div class="mp-detail-row"><span>运费单价</span><span class="mp-detail-value" id="mp-detail-rate"></span></div>
+                <div id="mp-detail-usa" class="mp-hidden">
+                  <div class="mp-detail-row"><span>目的地</span><span class="mp-detail-value" id="mp-detail-destination"></span></div>
+                  <div class="mp-detail-row"><span>基础运费</span><span class="mp-detail-value" id="mp-detail-base"></span></div>
+                  <div class="mp-detail-row"><span>异形费用</span><span class="mp-detail-value" id="mp-detail-irregular"></span></div>
+                </div>
+                <div class="mp-result-note" id="mp-result-note"></div>
+              </div>
+
+              <div class="mp-result-placeholder" id="mp-result-placeholder">
+                <div class="mp-placeholder-title">运费预估</div>
+                <p>填写行李信息后，点击「计算运费」，这里会显示计费重量与预估运费明细。</p>
+              </div>
+
+              <div class="mp-footer">
+                <div>实际重量与体积重量取较大值计费</div>
+                <div id="mp-footer-china">回国行李最低15磅计费，体积重除以166</div>
+                <div id="mp-footer-other" class="mp-hidden">加拿大境内及美国邮寄最低22磅计费，体积重除以160</div>
+                <div>以上为预估运费，最终以实际测量为准</div>
+                <button class="mp-booking-btn" id="mp-booking-btn" type="button">回国行李预约取件</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="mp-state-picker-mask mp-hidden" id="mp-state-picker">
+            <div class="mp-state-picker-panel">
+              <div class="mp-state-picker-header">
+                <div class="mp-state-picker-cancel mp-clickable" id="mp-state-cancel">取消</div>
+                <div class="mp-state-picker-title">选择目的地州</div>
+                <div class="mp-state-picker-confirm mp-clickable" id="mp-state-confirm">确定</div>
+              </div>
+              <div class="mp-state-picker-list" id="mp-state-list"></div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -435,5 +696,6 @@
     </div>
     <div class="toast">微信号已复制</div>
     <script src="china-shipping.js"></script>
+    <script src="calculator.js"></script>
   </body>
 </html>

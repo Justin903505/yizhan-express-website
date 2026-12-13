@@ -568,3 +568,39 @@ footer a {
     width: 100%;
   }
 }
+
+/* 回国页补充：禁寄清单 / 体积重对比 / 省钱提示 */
+.prohibited-box {
+  margin-top: 28px;
+  padding: 30px 32px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.prohibited-box h3 { margin: 0 0 10px; font-size: 1.25rem; }
+.prohibited-box p { color: #514c44; line-height: 1.8; margin: 0 0 12px; }
+.prohibited-box ul { margin: 0 0 12px; padding-left: 20px; color: #514c44; line-height: 1.9; }
+.volume-compare { margin-top: 44px; }
+.volume-compare h3 { font-size: 1.4rem; margin: 0 0 12px; }
+.volume-compare > p { color: #c6bfb6; line-height: 1.85; max-width: 960px; }
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 22px;
+}
+.compare-grid > div {
+  padding: 28px;
+  background: #292620;
+  border-radius: 16px;
+}
+.compare-grid .compare-us { outline: 2px solid var(--brand); background: #33291d; }
+.compare-grid span { color: #c6bfb6; }
+.compare-grid strong { display: block; font-size: 1.55rem; margin: 10px 0 6px; color: #fff; }
+.compare-grid p { margin: 0; color: #d9b98c; font-weight: 700; }
+.saving-tip { margin-top: 26px; color: #c6bfb6; line-height: 1.85; }
+.saving-tip strong { color: #fff; }
+@media (max-width: 680px) {
+  .compare-grid { grid-template-columns: 1fr; }
+  .prohibited-box { padding: 24px 22px; }
+}
