@@ -75,6 +75,12 @@
   var root = document.querySelector(".mp-calculator");
   if (!root) return;
 
+  // Page may preselect a service tab (e.g. canada-shipping.html).
+  var defaultService = root.getAttribute("data-default-service");
+  if (defaultService === "canada" || defaultService === "usa") {
+    data.serviceType = defaultService;
+  }
+
   function $(selector) {
     return root.querySelector(selector);
   }

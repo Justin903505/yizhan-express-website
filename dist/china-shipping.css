@@ -604,3 +604,6 @@ footer a {
   .compare-grid { grid-template-columns: 1fr; }
   .prohibited-box { padding: 24px 22px; }
 }
+
+.pickup-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .pickup-grid { grid-template-columns: 1fr; } }
