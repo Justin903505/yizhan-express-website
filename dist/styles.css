@@ -717,3 +717,21 @@ footer button {
 .footer-qrs figcaption { margin-top: 8px; color: #c6bfb6; font-size: 0.85rem; }
 
 footer button { justify-self: end; }
+
+/* slim single-row footer */
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 5vw;
+  flex-wrap: wrap;
+}
+footer img { width: 150px; }
+.footer-qrs { grid-column: auto; padding-top: 0; gap: 18px; }
+.footer-qrs img { width: 88px; height: 88px; }
+.footer-qrs figcaption { margin-top: 5px; font-size: 0.78rem; }
+.copyright { grid-column: auto; margin: 0; }
+@media (max-width: 900px) {
+  footer { justify-content: center; text-align: center; }
+}
