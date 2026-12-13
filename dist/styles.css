@@ -475,12 +475,12 @@ input {
   line-height: 1.7;
 }
 footer {
-  padding: 55px 7vw;
+  padding: 26px 7vw 20px;
   background: #0d0c0a;
   color: #fff;
   display: grid;
   grid-template-columns: auto 1fr auto;
-  gap: 30px;
+  gap: 16px;
   align-items: center;
 }
 footer img {
@@ -699,15 +699,15 @@ footer button {
 .footer-qrs {
   grid-column: 1/-1;
   display: flex;
-  gap: 28px;
+  gap: 22px;
   flex-wrap: wrap;
   justify-content: center;
-  padding-top: 10px;
+  padding-top: 2px;
 }
 .footer-qrs figure { margin: 0; text-align: center; }
 .footer-qrs img {
-  width: 132px;
-  height: 132px;
+  width: 104px;
+  height: 104px;
   object-fit: cover;
   border-radius: 8px;
   background: #fff;
