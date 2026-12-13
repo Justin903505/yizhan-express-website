@@ -149,7 +149,12 @@ a {
   border: 1px solid #aaa096;
   border-radius: 999px;
   background: transparent;
+  color: var(--ink);
   padding: 12px 20px;
+}
+.secondary:visited,
+.appointment-link:visited {
+  color: var(--ink);
 }
 .section {
   padding: 105px 7vw;
