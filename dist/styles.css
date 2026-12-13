@@ -123,6 +123,14 @@ a {
   display: block;
   color: var(--ink);
 }
+.hero-trust-copy {
+  max-width: 620px;
+  margin: -20px 0 30px;
+  color: #4f4b47;
+  font-size: clamp(1rem, 1.35vw, 1.28rem);
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+}
 .hero-actions {
   display: flex;
   gap: 12px;

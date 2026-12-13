@@ -325,8 +325,8 @@
   margin-top: 30px;
 }
 .price-actions .secondary {
-  color: #fff;
-  border-color: #6c6459;
+  color: var(--ink);
+  border-color: #aaa096;
 }
 .luggage-gallery-section {
   background: #f5efe6;
@@ -353,6 +353,10 @@
   width: 100%;
   height: 440px;
   object-fit: cover;
+}
+.luggage-gallery .review-card img {
+  object-fit: contain;
+  background: #fff;
 }
 .luggage-gallery figcaption {
   padding: 18px 22px;
