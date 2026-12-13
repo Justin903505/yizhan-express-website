@@ -330,8 +330,29 @@ a {
   border: 1px solid #4a463f;
 }
 .assurance-grid > div {
-  padding: 44px;
+  padding: 36px 36px 40px;
   background: var(--ink);
+}
+.assurance-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 26px;
+}
+.assurance-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #d9b98c;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(217, 185, 140, 0.45);
+  padding-bottom: 2px;
+}
+.assurance-link:hover {
+  color: #ecd3ac;
+  border-bottom-color: #ecd3ac;
 }
 .assurance-grid span {
   color: #b88e61;

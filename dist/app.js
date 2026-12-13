@@ -19,11 +19,11 @@ document.querySelectorAll(".open-notice").forEach((button) =>
     noticeModal.setAttribute("aria-hidden", "false");
   }),
 );
-document.querySelector(".notice-close").addEventListener("click", () => {
+document.querySelector(".notice-close")?.addEventListener("click", () => {
   noticeModal.classList.remove("show");
   noticeModal.setAttribute("aria-hidden", "true");
 });
-noticeModal.addEventListener("click", (event) => {
+noticeModal?.addEventListener("click", (event) => {
   if (event.target === noticeModal)
     document.querySelector(".notice-close").click();
 });
@@ -40,18 +40,19 @@ document.querySelectorAll(".copy-wechat").forEach((b) =>
       t.remove();
     }
     const toast = document.querySelector(".toast");
-    toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 1800);
+    if (toast) {
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 1800);
+    }
   }),
 );
 const menu = document.querySelector(".menu-toggle"),
   nav = document.querySelector(".nav");
-menu.addEventListener("click", () => {
+menu?.addEventListener("click", () => {
   const open = nav.classList.toggle("open");
   menu.setAttribute("aria-expanded", String(open));
 });
-nav
-  .querySelectorAll("a")
+nav?.querySelectorAll("a")
   .forEach((a) =>
     a.addEventListener("click", () => nav.classList.remove("open")),
   );
