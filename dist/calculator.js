@@ -171,6 +171,15 @@
       setText("#mp-result-note", data.chargeReason);
     }
 
+    toggle($("#mp-result-placeholder"), !data.valid);
+    setText(
+      "#mp-booking-btn",
+      data.serviceType === "china"
+        ? "回国行李预约取件"
+        : data.serviceType === "canada"
+          ? "境内行李邮寄预约取件"
+          : "邮寄到美国行李预约取件",
+    );
     toggle($("#mp-footer-china"), data.serviceType === "china");
     toggle($("#mp-footer-other"), data.serviceType !== "china");
 
@@ -437,7 +446,7 @@
     });
 
     var result = $("#mp-result");
-    if (result) {
+    if (result && window.innerWidth <= 900) {
       result.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
