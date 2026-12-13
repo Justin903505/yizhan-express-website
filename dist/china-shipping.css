@@ -619,3 +619,11 @@ footer a {
 .zone-list { margin-top: 24px; display: grid; gap: 12px; }
 .zone-list p { margin: 0; color: #c6bfb6; line-height: 1.8; }
 .zone-list strong { color: #fff; margin-right: 14px; white-space: nowrap; }
+
+.packing-link {
+  color: var(--brand-dark, #785533);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.price-section .packing-link, .detail-cta .packing-link { color: #e8cda5; }
