@@ -83,7 +83,7 @@ a {
   display: flex;
   align-items: center;
   padding: 75px 7vw 85px;
-  background: linear-gradient(180deg, #c5aa8d 0%, #ccb194 20%, #cfb499 40%, #d4baa1 55%, #cbb39b 70%, #b59f88 85%, #d7bfa7 100%);
+  background: linear-gradient(180deg, #ccb69f 0%, #d3bda5 25%, #d4bea8 50%, #d6c3b1 75%, #d7c6b4 100%);
   overflow: hidden;
   position: relative;
 }
