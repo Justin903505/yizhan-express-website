@@ -608,3 +608,14 @@ footer a {
 
 .pickup-grid { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 900px) { .pickup-grid { grid-template-columns: 1fr; } }
+
+.zone-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  margin-top: 8px;
+}
+.zone-list { margin-top: 24px; display: grid; gap: 12px; }
+.zone-list p { margin: 0; color: #c6bfb6; line-height: 1.8; }
+.zone-list strong { color: #fff; margin-right: 14px; white-space: nowrap; }
