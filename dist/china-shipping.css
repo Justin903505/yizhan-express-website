@@ -331,9 +331,14 @@
   gap: 12px;
   margin-top: 30px;
 }
-.price-actions .secondary {
+.price-actions .primary {
+  background: #fff;
   color: var(--ink);
-  border-color: #aaa096;
+}
+.price-actions .secondary,
+.price-actions .secondary:visited {
+  color: #fff;
+  border-color: #8a8378;
 }
 .luggage-gallery-section {
   background: #f5efe6;
