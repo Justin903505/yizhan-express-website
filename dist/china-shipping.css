@@ -367,7 +367,8 @@
   width: 100%;
   height: auto;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
+  object-fit: contain;
+  background: #f3ecdf;
 }
 .luggage-gallery .review-card {
   flex-basis: min(42vw, 320px);
